@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tramkiemtrahd.github.io/sitemap.xml
